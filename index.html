@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>home page</title>
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body class="bg-secondary">
+    <!-- Top Date & Time Bar -->
+    <div class="bg-dark text-white py-2 shadow-sm">
+        <div class="container d-flex justify-content-between align-items-center small">
+            <div>
+                <i class="bi bi-calendar3 me-2 text-warning"></i>
+                <span id="current-date">Loading date...</span>
+            </div>
+            <div>
+                <i class="bi bi-clock me-2 text-warning"></i>
+                <span id="current-time" class="fw-bold">00:00:00 AM</span>
+            </div>
+        </div>
+    </div>
+
+    <!--navbar section-->
+    <nav class="navbar navbar-expand-lg bg-success">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+                aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav">
+                    <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    <a class="nav-link" href="menu.html">Menu</a>
+                    <a class="nav-link" href="gallary.html">gallary</a>
+                    <a class="nav-link" href="contact.html">contact</a>
+
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <br>
+
+    <!--hero section-->
+    <div id="carouselExampleFade" class="carousel slide carousel-fade" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="last.jfif" class="d-block w-100" alt="..." height="600px" width="350px">
+            </div>
+            <div class="carousel-item">
+                <img src="food 1.webp" class="d-block w-100" alt="..." height="600px" width="350px">
+            </div>
+            <div class="carousel-item">
+                <img src="food 7.jpg" class="d-block w-100" alt="..." height="600px" width="350px">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <br><br>
+    <!--food item-->
+
+    <section>
+        <div class="row row-cols-1 row-cols-md-2 g-4">
+            <div class="col">
+                <div class="card">
+                    <img src="food 1.webp" class="card-img-top h-150 w-150" alt="..." height="300px" width="300px">
+                    <div class="card-body">
+                        <h5 class="card-title">fast food</h5>
+                        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to
+                            additional content. This content is a little bit longer.</p>
+                        <a href="gallary.html" class="btn btn-primary">View more</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <img src="food 2.avif" class="card-img-top h-150 w-150" alt="..." height="300px" width="300px">
+                    <div class="card-body">
+                        <h5 class="card-title">vegetable</h5>
+                        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to
+                            additional content. This content is a little bit longer.</p>
+                        <a href="gallary.html" class="btn btn-primary">view more</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <img src="food 4.jpg" class="card-img-top h-150 w-150" alt="..." height="300px" width="300px">
+                    <div class="card-body">
+                        <h5 class="card-title"> non vegetable</h5>
+                        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to
+                            additional content.</p>
+                        <a href="gallary.html" class="btn btn-primary">view more</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <img src="food 5.jpg" class="card-img-top h-150 w-150" alt="..." height="300px" width="300px">
+                    <div class="card-body">
+                        <h5 class="card-title">sweet item</h5>
+                        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to
+                            additional content. This content is a little bit longer.</p>
+                        <a href="gallary.html" class="btn btn-primary">view more</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+
+
+    <!--footer section-->
+
+    <footer class="py-3 my-4 text-white">
+        <ul class="nav justify-content-center border-bottom pb-3 mb-3 ">
+            <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Home</a></li>
+            <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Features</a></li>
+            <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Pricing</a></li>
+            <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">FAQs</a></li>
+            <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">About</a></li>
+        </ul>
+        <p class="text-center text-body-secondary">© 2025 Company, Inc</p>
+    </footer>
+
+
+                 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script>
+        function updateDateTime() {
+            const now = new Date();
+            const dateOptions = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+            const currentDateString = now.toLocaleDateString('en-US', dateOptions);
+            const currentTimeString = now.toLocaleTimeString('en-US', {
+                hour: '2-digit',
+                minute: '2-digit',
+                second: '2-digit',
+                hour12: true
+            });
+            document.getElementById('current-date').textContent = currentDateString;
+            document.getElementById('current-time').textContent = currentTimeString;
+        }
+        updateDateTime();
+        setInterval(updateDateTime, 1000);
+    </script>
+</body>
+
+</html>
